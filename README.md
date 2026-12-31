@@ -5,7 +5,7 @@
 </p>
 
 # Hi, I'm Prakashpuri Gauswami (@zvirox) 👋
-### Cybersecurity Analyst & SOC Practitioner · Agentic AI Builder · Gujarat, India
+### Cybersecurity Analyst & AI Security Researcher · Agentic AI Builder · Gujarat, India
 
 [![Website](https://img.shields.io/badge/website-zvirox.in-ff50a6?style=flat-square&logo=firefox)](https://zvirox.in)
 [![GitHub Sponsors](https://img.shields.io/badge/sponsor-GitHub%20Sponsors-ea4aaa?style=flat-square&logo=githubsponsors)](https://github.com/sponsors/zvirox)
@@ -13,26 +13,23 @@
 [![Proton](https://img.shields.io/badge/proton-zvirox%40proton.me-6d4aff?style=flat-square&logo=protonmail)](mailto:zvirox@proton.me)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 
-I am a cybersecurity-focused IT professional and BCA graduate passionate about **Blue Team operations, SOC analysis, SIEM monitoring, and threat detection**. 
+I'm an IT professional and BCA graduate focused on AI security research, SIEM monitoring, and threat detection.
 
-As an **agentic AI builder and vibe coder**, I orchestrate modern AI coding agents to architect and ship real, working Linux and Android TV applications under the **[Zvirox](https://zvirox.in)** open-source project. Building real-world software allows me to inspect system boundaries, analyze attack vectors hands-on, pursue my love for creative video/audio editing on Linux, and give back privacy-first, local-only tools to the open-source community.
-
----
-
-## 🛡️ Cybersecurity & Defensive Homelab
-
-I focus on practical Blue Team defense, telemetry analysis, and incident detection:
-
-- **SIEM & Security Monitoring:** Virtualized security lab running **Wazuh** for centralized log collection, endpoint monitoring, and security event analysis.
-- **Endpoint Telemetry:** Ingesting and investigating **Windows Sysmon** events and Linux audit logs.
-- **Network Traffic & Protocol Analysis:** Packet inspection with **Wireshark**, network reconnaissance and port scanning with **Nmap**, TCP/IP, DNS, DHCP, and HTTP/HTTPS analysis.
-- **Operating System Hardening:** Hands-on Linux administration (Arch Linux, Fedora, Ubuntu, Kali Linux) and Windows security troubleshooting.
-- **Virtualization:** Multi-node security lab environments built with **KVM / QEMU**.
-- **Regulated Operations Experience:** 7+ years of banking & compliance experience (Axis Bank, Kotak Mahindra Bank, ICICI Bank) maintaining **99% compliance audit accuracy** and strict operational controls.
+I also build Linux and Android TV apps under **[Zvirox](https://zvirox.in)** as a vibe coder and agentic AI builder. Writing full applications lets me test system boundaries and attack vectors in practice, build the video and audio tools I like using on Linux, and share local-only open-source software.
 
 ---
 
-## 🚀 Open-Source Software Projects (Built with Agentic AI)
+## Cybersecurity & Defensive Homelab
+
+- Multi-node virtualized lab built with **KVM / QEMU**, running **Wazuh** for centralized log collection, endpoint monitoring, and event analysis
+- Ingesting and investigating **Windows Sysmon** events and Linux audit logs
+- Packet inspection with **Wireshark**, network scanning with **Nmap**, and traffic analysis across TCP/IP, DNS, DHCP, and HTTP/HTTPS
+- Linux administration across Arch Linux, Fedora, Ubuntu, and Kali Linux, alongside Windows security troubleshooting
+- 7+ years in banking and compliance (Axis Bank, Kotak Mahindra Bank, ICICI Bank), maintaining 99% compliance audit accuracy under strict operational controls
+
+---
+
+## Open-Source Software Projects
 
 | Logo | Project | Platform | Status | Website & Downloads | Focus | Licence |
 | :---: | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -43,15 +40,22 @@ I focus on practical Blue Team defense, telemetry analysis, and incident detecti
 | <img src="https://raw.githubusercontent.com/zvirox/agentic-tuneup-pro/main/.github/assets/logo.png" alt="Agentic Tuneup Pro logo" width="32" height="32" /> | **[Agentic Tuneup Pro](https://github.com/zvirox/agentic-tuneup-pro)** | Linux | ![Release](https://img.shields.io/github/v/release/zvirox/agentic-tuneup-pro?include_prereleases&style=flat-square&label=v&labelColor=111213&color=3355FF) | [Project](https://zvirox.in/projects/atp/) · [Download](https://zvirox.in/downloads/atp/) | Safety-first disk cleaner & system optimizer (Rust, Tauri 2, React 19, MCP) | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
 | <img src="https://raw.githubusercontent.com/zvirox/net-watch-pro/main/docs/assets/net-watch-pro-logo.png" alt="Net Watch Pro logo" width="32" height="32" /> | **[Net Watch Pro](https://github.com/zvirox/net-watch-pro)** | Linux | ![Release](https://img.shields.io/github/v/release/zvirox/net-watch-pro?include_prereleases&style=flat-square&label=v&labelColor=111213&color=3355FF) | [Project](https://zvirox.in/projects/nwp/) · [Download](https://zvirox.in/downloads/nwp/) | Real-time network speed & per-app tracker (Rust, Aya eBPF, Tauri 2, React 19) | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
 | <img src="https://raw.githubusercontent.com/zvirox/your-tv-friend/main/launcher/app/src/main/res/drawable-nodpi/icon.png" alt="Your TV Friend logo" width="32" height="32" /> | **[Your TV Friend](https://github.com/zvirox/your-tv-friend)** | Android TV | ![Release](https://img.shields.io/github/v/release/zvirox/your-tv-friend?include_prereleases&style=flat-square&label=v&labelColor=111213&color=10B981) | [Project](https://zvirox.in/projects/ytf/) · [Download](https://zvirox.in/downloads/ytf/) | Native Android TV launcher in 5 looks (Java, ADB, Python) | [MIT](https://opensource.org/licenses/MIT) |
+| <img src="https://raw.githubusercontent.com/zvirox/zvirox-tech-dev/main/assets/images/logos/mothership-vibe.png" alt="Mothership Vibe logo" width="32" height="32" /> | **[Mothership Vibe](https://github.com/climin-ai/mothership-vibe)** | Linux | ![Release](https://img.shields.io/github/v/release/climin-ai/mothership-vibe?include_prereleases&style=flat-square&label=v&labelColor=111213&color=3355FF) | [Overview](https://zvirox.in/climin-ai/mothership-vibe/) · [Download](https://zvirox.in/downloads/msv/) | Desktop AI coding agent with multi-agent Force (Rust, Tauri 2, Go, React 19) | [MIT](https://opensource.org/licenses/MIT) |
+| <img src="https://raw.githubusercontent.com/zvirox/zvirox-tech-dev/main/assets/images/logos/mothership-code.png" alt="Mothership Code logo" width="32" height="32" /> | **[Mothership Code](https://github.com/climin-ai/mother-ship-code)** | Web / VPS | `v1.0.0` | [Overview](https://zvirox.in/climin-ai/mothership-code/) | Self-hosted browser AI coding agent for VPS (TypeScript, Node 22, React 19, Docker) | [MIT](https://opensource.org/licenses/MIT) |
+| <img src="https://raw.githubusercontent.com/zvirox/zvirox-tech-dev/main/assets/images/logos/climin-ai.png" alt="Climin AI Gateway logo" width="32" height="32" /> | **[Climin AI Gateway](https://climinai.zvirox.in)** | Cloud / SaaS | `Pre-Launch` | [Overview](https://zvirox.in/climin-ai/gateway/) · [Portal](https://climinai.zvirox.in) | Dual OpenAI/Anthropic ZDR coding inference gateway (TypeScript, Hono, Next.js, Cloud Run) | Commercial |
+| <img src="https://raw.githubusercontent.com/zvirox/hey-hi-hello/main/.github/assets/logo.png" alt="hey-hi-hello logo" width="32" height="32" /> | **[hey-hi-hello](https://github.com/zvirox/hey-hi-hello)** | Cross-platform | ![Release](https://img.shields.io/github/v/release/zvirox/hey-hi-hello?include_prereleases&style=flat-square&label=v&labelColor=111213&color=10B981) | [Guide](https://zvirox.in/skills/hey-hi-hello/) · [Install](https://zvirox.in/downloads/#skills) | Local-first AI skill router & reversible vault CLI (TypeScript, Node.js, npm) | [MIT](https://opensource.org/licenses/MIT) |
+| <img src="https://raw.githubusercontent.com/climin-ai/mammoth/main/docs/mammoth.png" alt="Mammoth logo" width="32" height="32" /> | **[Mammoth](https://github.com/climin-ai/mammoth)** | Linux | `Early Dev` | — | Ambient AI companion bot for Mothership Vibe (TypeScript, Go, React) | [MIT](https://opensource.org/licenses/MIT) |
+| <img src="https://raw.githubusercontent.com/climin-ai/sabretooth/main/docs/bot-reference.png" alt="Sabretooth avatars" width="48" /> | **[Sabretooth](https://github.com/climin-ai/sabretooth)** | Linux | `Early Dev` | — | Goal-driven engineering bot for Mothership Vibe (TypeScript, Go, React) | [MIT](https://opensource.org/licenses/MIT) |
+| <img src="https://raw.githubusercontent.com/zvirox/zvirox-tech-dev/main/assets/images/logos/cet.png" alt="Capture Event Track logo" width="32" height="32" /> | **[Capture Event Track](https://github.com/zvirox/capture-event-track)** | Open Spec | `v0.1-draft` | [Spec](https://zvirox.in/projects/cet/) | Recorder-neutral JSON Lines screen telemetry format (JSON Schema, `.cet.jsonl`) | [Apache-2.0](https://www.apache.org/licenses/LICENSE-2.0) / CC BY 4.0 |
+| <img src="https://raw.githubusercontent.com/zvirox/zvirox-tech-dev/main/assets/images/zvirox-logo.png" alt="Zvirox Web logo" width="48" /> | **[Zvirox Web](https://github.com/zvirox/zvirox-tech-dev)** | Web | `Active` | [Website](https://zvirox.in) · [Downloads](https://zvirox.in/downloads/) | Official site, release manifest sync & docs hub (Jekyll 4, SCSS, GitHub Pages) | [MIT](https://opensource.org/licenses/MIT) |
 
-### Why I Build Open-Source Software:
-1. **Hands-on Security & Threat Modeling:** Writing and auditing complete software architectures gives me deep, practical intuition for finding vulnerabilities, securing IPC channels, and inspecting code.
-2. **Tools I Actually Use:** As a creator who loves video and audio editing, I build local-first Linux tools that don't depend on proprietary subscriptions or telemetry.
-3. **Open-Source Contribution:** Giving back capable, local-first tools to the Linux and Android communities.
+### Why I Build These
+
+Writing and auditing full applications gives me practical experience securing IPC channels, spotting vulnerabilities, and reading unfamiliar code. I also edit video and audio on Linux and wanted local tools without subscriptions or telemetry, so I publish what I build for others on Linux and Android TV.
 
 ---
 
-## 🛠️ Technical Toolkit
+## Technical Toolkit
 
 ```text
 Cybersecurity:   Wazuh (SIEM) · Wireshark · Nmap · Sysmon · Kali Linux · MITRE ATT&CK
@@ -63,12 +67,11 @@ Languages/Stack: Rust · Java · Python · TypeScript / JS · Bash · Tauri 2 ·
 
 ---
 
-## 🎯 Career Mission & Contact
+## Contact & Roles
 
-My primary career objective is to transition into an entry-level **Cybersecurity Analyst / SOC Analyst L1** role, bringing operational rigor, compliance discipline, and an engineer's understanding of software, systems, and AI technologies.
+I'm looking for an entry-level **AI Security Researcher** or **Cybersecurity Analyst** role worldwide. My background combines 7+ years in banking and compliance operations with hands-on work in Linux systems, software internals, and AI tooling.
 
-- 🌍 **Website & Documentation:** [https://zvirox.in](https://zvirox.in)
-- 📖 **Technical Guides:** [https://zvirox.in/guides/](https://zvirox.in/guides/)
-- 📬 **Project & General Email:** [info@zvirox.in](mailto:info@zvirox.in)
-- 🔒 **Direct & Security / Confidential:** [zvirox@proton.me](mailto:zvirox@proton.me)
-- 🤝 **Opportunities:** Open to SOC Analyst, Blue Team & Security Operations roles worldwide.
+- Website & Documentation: [https://zvirox.in](https://zvirox.in)
+- Technical Guides: [https://zvirox.in/guides/](https://zvirox.in/guides/)
+- Project & General Email: [info@zvirox.in](mailto:info@zvirox.in)
+- Direct & Security / Confidential: [zvirox@proton.me](mailto:zvirox@proton.me)
