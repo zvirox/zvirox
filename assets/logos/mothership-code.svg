@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Mothership Code logo">
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="#DC2626" />
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="4" />
+  
+  <polygon points="256,92 420,256 256,420 92,256" fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linejoin="round" />
+  <g stroke="#FFFFFF" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="256" y1="326" x2="256" y2="262" />
+    <path d="M 256 262 C 256 236 212 232 212 204" />
+    <path d="M 256 262 C 256 236 300 232 300 204" />
+  </g>
+  <circle cx="212" cy="196" r="20" fill="#FEE2E2" />
+  <circle cx="300" cy="196" r="20" fill="#FEE2E2" />
+  <circle cx="256" cy="332" r="20" fill="#FEE2E2" />
+
+</svg>

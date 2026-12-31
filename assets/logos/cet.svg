@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Capture Event Track logo">
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="#D97706" />
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="4" />
+  
+  <g fill="none" stroke="#FEF3C7" stroke-width="22" stroke-linecap="round">
+    <path d="M 153.6 223.1 A 60 60 0 1 1 246.0 158.5" />
+    <path d="M 131.8 254.3 A 98 98 0 1 1 282.7 148.6" />
+  </g>
+  <polygon points="188,174 206,368 256,314 306,392 342,370 292,292 366,274"
+           fill="#FFFFFF" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round" />
+
+</svg>

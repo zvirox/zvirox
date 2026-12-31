@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Starship Control logo">
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="#6D28D9" />
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="4" />
+  
+  <g fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="204,154 256,102 308,154" />
+    <polyline points="358,204 410,256 358,308" />
+    <polyline points="308,358 256,410 204,358" />
+    <polyline points="154,308 102,256 154,204" />
+    <circle cx="256" cy="256" r="64" />
+  </g>
+  <circle cx="364" cy="148" r="18" fill="#DDD6FE" />
+  <circle cx="148" cy="148" r="18" fill="#DDD6FE" />
+  <circle cx="256" cy="256" r="20" fill="#DDD6FE" />
+
+</svg>

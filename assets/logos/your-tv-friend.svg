@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Your TV Friend logo">
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="#526071" />
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="4" />
+  
+  <rect x="96" y="138" width="320" height="228" rx="36" fill="#F8FAFC" />
+  <clipPath id="tvScreen">
+    <rect x="122" y="164" width="214" height="176" rx="18" />
+  </clipPath>
+  <g clip-path="url(#tvScreen)">
+    <rect x="122" y="164" width="54" height="176" fill="#38BDF8" />
+    <rect x="176" y="164" width="53" height="176" fill="#F472B6" />
+    <rect x="229" y="164" width="53" height="176" fill="#FBBF24" />
+    <rect x="282" y="164" width="54" height="176" fill="#34D399" />
+  </g>
+  <rect x="122" y="164" width="214" height="176" rx="18" fill="none" stroke="#1E293B" stroke-width="10" />
+  <circle cx="372" cy="216" r="18" fill="#334155" />
+  <circle cx="372" cy="282" r="18" fill="#334155" />
+  <line x1="174" y1="366" x2="152" y2="394" stroke="#F8FAFC" stroke-width="22" stroke-linecap="round" />
+  <line x1="338" y1="366" x2="360" y2="394" stroke="#F8FAFC" stroke-width="22" stroke-linecap="round" />
+
+</svg>

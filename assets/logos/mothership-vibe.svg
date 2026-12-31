@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Mothership Vibe logo">
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="#C026D3" />
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="4" />
+  
+  <polygon points="256,102 384,324 256,274 128,324" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round" />
+  <polygon points="256,162 320,282 256,254 192,282" fill="#C026D3" />
+  <circle cx="192" cy="378" r="20" fill="#FAE8FF" />
+  <circle cx="256" cy="378" r="20" fill="#FAE8FF" />
+  <circle cx="320" cy="378" r="20" fill="#FAE8FF" />
+
+</svg>

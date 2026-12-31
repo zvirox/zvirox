@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Zvirox Cyber Lab logo">
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="#059669" />
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="4" />
+  
+  <polygon points="256,98 394,177 394,335 256,414 118,335 118,177"
+           fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linejoin="round" />
+  <polyline points="184,218 232,256 184,294" fill="none" stroke="#D1FAE5" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="252" y1="294" x2="324" y2="294" stroke="#D1FAE5" stroke-width="24" stroke-linecap="round" />
+
+</svg>

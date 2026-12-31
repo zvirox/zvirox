@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Screen Studio Pro logo">
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="#E11D48" />
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="4" />
+  
+  <g fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 116 184 L 116 132 Q 116 116 132 116 L 184 116" />
+    <path d="M 328 116 L 380 116 Q 396 116 396 132 L 396 184" />
+    <path d="M 116 328 L 116 380 Q 116 396 132 396 L 184 396" />
+    <path d="M 328 396 L 380 396 Q 396 396 396 380 L 396 328" />
+    <circle cx="256" cy="256" r="82" />
+  </g>
+  <circle cx="256" cy="256" r="36" fill="#FFE4E6" />
+
+</svg>

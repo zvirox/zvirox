@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Easy Edits Pro logo">
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="#EA580C" />
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="4" />
+  
+  <rect x="104" y="170" width="194" height="44" rx="22" fill="#FFFFFF" />
+  <rect x="172" y="246" width="236" height="44" rx="22" fill="#FFFFFF" />
+  <rect x="122" y="322" width="186" height="44" rx="22" fill="#FFFFFF" />
+  <!-- Orange cutout gap around playhead -->
+  <rect x="234" y="142" width="44" height="256" fill="#EA580C" />
+  <!-- Prominent playhead marker & scrubber -->
+  <polygon points="222,94 290,94 256,144" fill="#FED7AA" />
+  <rect x="245" y="136" width="22" height="276" rx="11" fill="#FED7AA" />
+
+</svg>

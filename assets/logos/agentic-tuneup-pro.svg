@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Agentic Tuneup Pro logo">
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="#0891B2" />
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="4" />
+  
+  <path d="M 256 96 L 384 142 L 384 252 C 384 334 326 388 256 416 C 186 388 128 334 128 252 L 128 142 Z"
+        fill="none" stroke="#FFFFFF" stroke-width="26" stroke-linejoin="round" />
+  <path d="M 186 286 A 78 78 0 1 1 326 286" fill="none" stroke="#CFFAFE" stroke-width="24" stroke-linecap="round" />
+  <line x1="256" y1="274" x2="306" y2="214" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" />
+  <circle cx="256" cy="274" r="20" fill="#FFFFFF" />
+
+</svg>

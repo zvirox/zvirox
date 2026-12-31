@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Net Watch Pro logo">
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="#2563EB" />
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="4" />
+  
+  <g fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 148 176 A 148 148 0 0 1 364 176" />
+    <path d="M 192 214 A 88 88 0 0 1 320 214" />
+  </g>
+  <circle cx="256" cy="242" r="18" fill="#DBEAFE" />
+  <g fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="196" y1="396" x2="196" y2="294" />
+    <polyline points="158,330 196,290 234,330" />
+    <line x1="316" y1="290" x2="316" y2="392" />
+    <polyline points="278,356 316,396 354,356" />
+  </g>
+
+</svg>

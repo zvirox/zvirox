@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="hey-hi-hello logo">
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="#0D9488" />
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="4" />
+  
+  <g fill="none" stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 116 178 L 116 130 Q 116 116 130 116 L 178 116" />
+    <path d="M 116 334 L 116 382 Q 116 396 130 396 L 178 396" />
+    <path d="M 334 396 L 382 396 Q 396 396 396 382 L 396 334" />
+  </g>
+  <!-- 4-point sparkle at top right -->
+  <path d="M 366 104 L 378 140 L 414 152 L 378 164 L 366 200 L 354 164 L 318 152 L 354 140 Z" fill="#CCFBF1" />
+  <!-- Minimalist cat head -->
+  <path d="M 164 186 L 214 218 C 228 212 242 210 256 210 C 270 210 284 212 298 218 L 348 186 L 348 278 C 348 326 308 358 256 358 C 204 358 164 326 164 278 Z"
+        fill="#FFFFFF" stroke="#FFFFFF" stroke-width="10" stroke-linejoin="round" />
+  <circle cx="220" cy="272" r="15" fill="#0F766E" />
+  <circle cx="292" cy="272" r="15" fill="#0F766E" />
+  <polygon points="244,300 268,300 256,314" fill="#0F766E" />
+
+</svg>

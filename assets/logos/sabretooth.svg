@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Sabretooth logo">
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="#C2410C" />
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="4" />
+  
+  <!-- Angular smilodon head with wide cheekbones & pointed ears -->
+  <polygon points="122,108 198,154 256,144 314,154 390,108 384,218 352,292 256,318 160,292 128,218"
+           fill="#FFFFFF" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round" />
+  <!-- Fierce slanted brow eyes -->
+  <polygon points="168,202 228,224 184,238" fill="#1E293B" />
+  <polygon points="344,202 284,224 328,238" fill="#1E293B" />
+  <!-- Nose -->
+  <polygon points="236,258 276,258 256,280" fill="#C2410C" />
+  <!-- Bold wide twin sabre fangs dropping cleanly below jaw -->
+  <polygon points="174,292 222,298 186,408" fill="#FEF3C7" stroke="#C2410C" stroke-width="8" stroke-linejoin="round" />
+  <polygon points="338,292 290,298 326,408" fill="#FEF3C7" stroke="#C2410C" stroke-width="8" stroke-linejoin="round" />
+
+</svg>

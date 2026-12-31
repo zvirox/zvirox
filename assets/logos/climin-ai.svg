@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Climin AI Gateway logo">
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="#BE123C" />
+  <rect x="18" y="18" width="476" height="476" rx="106" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="4" />
+  
+  <polyline points="118,176 204,256 118,336" fill="none" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round" />
+  <g stroke="#FFFFFF" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="226" y1="256" x2="352" y2="256" />
+    <polyline points="246,256 296,158 352,158" />
+    <polyline points="246,256 296,354 352,354" />
+  </g>
+  <circle cx="374" cy="158" r="24" fill="#FFE4E6" />
+  <circle cx="374" cy="256" r="24" fill="#FFE4E6" />
+  <circle cx="374" cy="354" r="24" fill="#FFE4E6" />
+
+</svg>
